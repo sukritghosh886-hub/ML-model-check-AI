@@ -1,0 +1,6 @@
+{
+  "name": "ML Model Checker AI",
+  "description": "Intelligent machine learning evaluation platform for dataset auditing, browser-side model benchmarking, overfitting and leakage diagnostics, and AI-explained reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
